@@ -35,7 +35,7 @@ def fahrenheit_to_celsius(f: float) -> float:
 
 
 def main():
-    print("Unit Convertor")
+    print("Unit Converter")
     print("--------------")
     print("1. km → miles")
     print("2. miles → km")
@@ -44,7 +44,7 @@ def main():
     print("5. °C → °F")
     print("6. °F → °C")
 
-    choice = input("\nChoose a convertion (1-6): ").strip()
+    choice = input("\nChoose a conversion (1-6): ").strip()
     value = float(input("Enter value: ").strip())
 
     if choice == "1":
